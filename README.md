@@ -61,8 +61,6 @@
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
 | **[spreadtracker](https://github.com/hiimalexjgarcia/spreadtracker)** | A Protracker-style music tracker built entirely in Excel | Python |
-| **[phpbrew](https://github.com/hiimalexjgarcia/phpbrew)** | Brew & manage PHP versions in pure PHP at HOME | PHP / Makefile |
-| **[hyperbeedeebee](https://github.com/hiimalexjgarcia/hyperbeedeebee)** | A MongoDB-like database built on top of Hyperbee with indexing | JavaScript |
 | **[smb1-physics-demo](https://github.com/hiimalexjgarcia/smb1-physics-demo)** | SMB1 physics demo | TypeScript |
 
 > ✏️ Replace with your real repositories.
