@@ -18,9 +18,6 @@
 - 🔭 I'm currently working on **personal projects and continuous learning**
 - 🌱 I'm currently learning **film, music, and computer science**
 - 👯 I'm looking to collaborate on **open source projects**
-- 🤔 I'm looking for help with **[AREA YOU NEED HELP]**
-- 💬 Ask me about **[YOUR EXPERTISE]**
-- 📫 How to reach me: **[YOUR-EMAIL] (or via my website)**
 - 😄 Pronouns: **he/him**
 - ⚡ Fun fact: **I study film and music in my spare time**
 
@@ -79,7 +76,6 @@
 
 [![Twitter / X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/hiimalexjgarcia)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hiimalexjgarcia.dev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[YOUR-EMAIL])
 
 </div>
 
