@@ -7,7 +7,6 @@
 
 ### Sysadmin & Developer · Tucson, AZ
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub+profile!;Building+%26+learning+every+day.;Open+to+collaboration+%26+opportunities.)](https://git.io/typing-svg)
 
 </div>
 
