@@ -17,7 +17,6 @@
 - 🔭 I'm currently working on **personal projects and continuous learning**
 - 🌱 I'm currently learning **film, music, and computer science**
 - 👯 I'm looking to collaborate on **open source projects**
-- 😄 Pronouns: **he/him**
 - ⚡ Fun fact: **I study film and music in my spare time**
 
 ---
