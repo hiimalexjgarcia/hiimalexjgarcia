@@ -44,6 +44,11 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hiimalexjgarcia&layout=compact&theme=github_dark&hide_border=true)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gh-stats-xcards.fly.dev/stats/hiimalexjgarcia?card=streak&theme=dark">
+  <img alt="GitHub contribution streak stats" src="https://gh-stats-xcards.fly.dev/stats/hiimalexjgarcia?card=streak&theme=github_light">
+</picture>
+
 ![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hiimalexjgarcia&theme=github_dark)
 
 </div>
