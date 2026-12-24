@@ -40,11 +40,25 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hiimalexjgarcia&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hiimalexjgarcia&show_icons=true&theme=github_dark&hide_border=true&count_private=true">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hiimalexjgarcia&show_icons=true&theme=default&hide_border=true&count_private=true">
+</picture>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hiimalexjgarcia&layout=compact&theme=github_dark&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hiimalexjgarcia&layout=compact&theme=github_dark&hide_border=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hiimalexjgarcia&layout=compact&theme=default&hide_border=true">
+</picture>
 
-![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hiimalexjgarcia&theme=github_dark)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gh-stats-xcards.fly.dev/stats/hiimalexjgarcia?card=streak&theme=dark">
+  <img alt="GitHub contribution streak stats" src="https://gh-stats-xcards.fly.dev/stats/hiimalexjgarcia?card=streak&theme=github_light">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hiimalexjgarcia&theme=github_dark">
+  <img alt="GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hiimalexjgarcia&theme=github">
+</picture>
 
 </div>
 
