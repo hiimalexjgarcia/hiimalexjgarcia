@@ -1,5 +1,4 @@
 <!-- Profile README for hiimalexjgarcia -->
-<!-- Tip: Replace bracketed placeholders like [YOUR NAME] with your real info. -->
 
 <div align="center">
 
@@ -35,8 +34,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-> ✏️ Edit the badges above to match your real stack. Browse more at [shields.io](https://shields.io) and [simpleicons.org](https://simpleicons.org).
-
 ---
 
 ## 📊 GitHub Stats
@@ -47,7 +44,7 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hiimalexjgarcia&layout=compact&theme=github_dark&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hiimalexjgarcia&theme=github-dark-blue&hide_border=true)
+![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hiimalexjgarcia&theme=github_dark)
 
 </div>
 
@@ -57,10 +54,8 @@
 
 | Project | Description | Tech |
 | ------- | ----------- | ---- |
-| **[spreadtracker](https://github.com/hiimalexjgarcia/spreadtracker)** | A Protracker-style music tracker built entirely in Excel | Python |
+| **[spreadtracker](https://github.com/hiimalexjgarcia/spreadtracker)** | A Protracker-style music tracker built entirely in Excel | Excel |
 | **[smb1-physics-demo](https://github.com/hiimalexjgarcia/smb1-physics-demo)** | SMB1 physics demo | TypeScript |
-
-> ✏️ Replace with your real repositories.
 
 ---
 
@@ -79,8 +74,6 @@
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
-
-> 💡 Tip: Use [github-activity-readme](https://github.com/jamesgeorge007/github-activity-readme) to auto-populate the section above.
 
 ---
 
