@@ -1,0 +1,68 @@
+name: Update README featured projects
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-projects:
+    name: Update this repo's README with recently updated repos
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update Featured Projects table
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const user = 'hiimalexjgarcia';
+
+            const repos = await github.paginate(github.rest.repos.listForUser, {
+              username: user,
+              sort: 'pushed',
+              direction: 'desc',
+              per_page: 100,
+            });
+
+            const top = repos
+              .filter((r) => !r.fork && r.name.toLowerCase() !== user.toLowerCase())
+              .slice(0, 5);
+
+            const lines = [
+              '| Project | Tech | Last updated |',
+              '| ------- | ---- | ------------ |',
+              ...top.map((r) => `| **[${r.name}](${r.html_url})** | ${r.language || '—'} | ${r.pushed_at.slice(0, 10)} |`),
+            ];
+
+            const start = '<!--START_SECTION:projects-->';
+            const end = '<!--END_SECTION:projects-->';
+            const content = fs.readFileSync('README.md', 'utf8');
+            const startAt = content.indexOf(start);
+            const endAt = content.indexOf(end);
+
+            if (startAt === -1 || endAt === -1 || endAt < startAt) {
+              core.setFailed('Could not find the projects section markers in README.md');
+              return;
+            }
+
+            const updated =
+              content.slice(0, startAt + start.length) +
+              '\n' + lines.join('\n') + '\n' +
+              content.slice(endAt);
+
+            fs.writeFileSync('README.md', updated);
+      - name: Commit changes
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update featured projects table"
+          git push
