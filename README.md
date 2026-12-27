@@ -71,11 +71,11 @@ The last 5 recently updated repositories. This table updates every day.
 <!--START_SECTION:projects-->
 | Project | Tech | Last updated |
 | ------- | ---- | ------------ |
+| **[docket](https://github.com/hiimalexjgarcia/docket)** | JavaScript | 2026-12-27 |
 | **[elkgraph](https://github.com/hiimalexjgarcia/elkgraph)** | TypeScript | 2026-12-23 |
 | **[linkboard](https://github.com/hiimalexjgarcia/linkboard)** | TypeScript | 2026-12-21 |
 | **[stomper-web](https://github.com/hiimalexjgarcia/stomper-web)** | TypeScript | 2026-12-17 |
 | **[ushipad](https://github.com/hiimalexjgarcia/ushipad)** | JavaScript | 2026-12-17 |
-| **[sequine](https://github.com/hiimalexjgarcia/sequine)** | JavaScript | 2026-12-16 |
 <!--END_SECTION:projects-->
 
 ---
