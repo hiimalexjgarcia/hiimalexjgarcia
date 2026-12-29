@@ -94,11 +94,11 @@ The last 5 recently updated repositories. This table updates every day.
 ## 📈 Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/2) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
-2. 💪 Opened PR [#2](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/2) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
-3. 🎉 Merged PR [#1](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/1) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
-4. 💪 Opened PR [#1](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/1) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
-5. 🎉 Merged PR [#42](https://github.com/hiimalexjgarcia/elkgraph/pull/42) in [hiimalexjgarcia/elkgraph](https://github.com/hiimalexjgarcia/elkgraph)
+1. 🎉 Merged PR [#63](https://github.com/hiimalexjgarcia/linkboard/pull/63) in [hiimalexjgarcia/linkboard](https://github.com/hiimalexjgarcia/linkboard)
+2. 💪 Opened PR [#63](https://github.com/hiimalexjgarcia/linkboard/pull/63) in [hiimalexjgarcia/linkboard](https://github.com/hiimalexjgarcia/linkboard)
+3. 🎉 Merged PR [#2](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/2) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
+4. 💪 Opened PR [#2](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/2) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
+5. 🎉 Merged PR [#1](https://github.com/hiimalexjgarcia/hiimalexjgarcia/pull/1) in [hiimalexjgarcia/hiimalexjgarcia](https://github.com/hiimalexjgarcia/hiimalexjgarcia)
 <!--END_SECTION:activity-->
 
 ---
