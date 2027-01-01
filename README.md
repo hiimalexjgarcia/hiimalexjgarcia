@@ -71,11 +71,11 @@ The last 5 recently updated repositories. This table updates every day.
 <!--START_SECTION:projects-->
 | Project | Tech | Last updated |
 | ------- | ---- | ------------ |
+| **[leetcode](https://github.com/hiimalexjgarcia/leetcode)** | TypeScript | 2027-01-01 |
+| **[st3-clone](https://github.com/hiimalexjgarcia/st3-clone)** | C | 2027-01-01 |
 | **[dailycodingproblem](https://github.com/hiimalexjgarcia/dailycodingproblem)** | JavaScript | 2026-12-31 |
 | **[linkboard](https://github.com/hiimalexjgarcia/linkboard)** | TypeScript | 2026-12-31 |
-| **[st3-clone](https://github.com/hiimalexjgarcia/st3-clone)** | C | 2026-12-28 |
 | **[docket](https://github.com/hiimalexjgarcia/docket)** | JavaScript | 2026-12-27 |
-| **[elkgraph](https://github.com/hiimalexjgarcia/elkgraph)** | TypeScript | 2026-12-23 |
 <!--END_SECTION:projects-->
 
 ---
